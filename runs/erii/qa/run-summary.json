@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "run_dir": "/Users/yanghongfei/code/csms/inventory-test/.codex-pet-runs/erii",
+  "spritesheet": "/Users/yanghongfei/code/csms/inventory-test/.codex-pet-runs/erii/final/spritesheet.webp",
+  "validation": "/Users/yanghongfei/code/csms/inventory-test/.codex-pet-runs/erii/final/validation.json",
+  "contact_sheet": "/Users/yanghongfei/code/csms/inventory-test/.codex-pet-runs/erii/qa/contact-sheet.png",
+  "review": "/Users/yanghongfei/code/csms/inventory-test/.codex-pet-runs/erii/qa/review.json",
+  "videos": "/Users/yanghongfei/code/csms/inventory-test/.codex-pet-runs/erii/qa/videos",
+  "package": "/Users/yanghongfei/.codex/pets/erii"
+}
