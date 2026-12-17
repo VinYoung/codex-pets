@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "run_dir": "/Users/yanghongfei/code/codex-pets/runs/erii-mingfei",
+  "spritesheet": "/Users/yanghongfei/code/codex-pets/runs/erii-mingfei/final/spritesheet.webp",
+  "validation": "/Users/yanghongfei/code/codex-pets/runs/erii-mingfei/final/validation.json",
+  "contact_sheet": "/Users/yanghongfei/code/codex-pets/runs/erii-mingfei/qa/contact-sheet.png",
+  "review": "/Users/yanghongfei/code/codex-pets/runs/erii-mingfei/qa/review.json",
+  "videos": null,
+  "package": "/Users/yanghongfei/.codex/pets/erii-mingfei"
+}
